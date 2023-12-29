@@ -4,8 +4,7 @@ Welcome to the esys-escript.github.io wiki!
 
 1. brew install boost-python3
 2. brew install python-setuptools
-
-brew install cppunit
+3. brew install cppunit
 2. brew install scons
 3. brew install cmake
 4. brew install suite-sparse
